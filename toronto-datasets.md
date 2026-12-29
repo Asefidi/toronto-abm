@@ -1,6 +1,6 @@
 # Toronto agent-based city model: dataset inventory
 
-Sources and local files found on December 29, 2026. Source links point to publisher pages; local files are in `~/Downloads` and are not included in this repository.
+Sources and local files found on December 29, 2026. Source links point to publisher pages; downloaded files are included in this repository. Local paths below refer to the original files in `~/Downloads`.
 
 ## Mobility and travel
 
